@@ -1,12 +1,24 @@
 # HERALD
+`Slack Welcomer Bot`
+
+[Slack #gw channel](https://hackclub.enterprise.slack.com/archives/C0CU5185HGC)
+
 
 A Slack Bot to Herald the arrival of newcomers. And to also say "Hark"
 
-Implemented a /hark command to say "Hark", which also has a "Say Hark" button appear that gets it to say "Hark"
+Has a /hark command to say "Hark", which also has a "Say Hark" button appear that gets it to say "Hark"
+
+(So slash command and button)
 
 Example:
 ![Slack image](image.png)
 
+(Got my brother to test)
+
 # How to view
 
 Join #gw
+
+# info
+
+Was made with a lot of help from [this guide](https://advent.hackclub.com/app/mission/4)
