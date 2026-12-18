@@ -11,7 +11,7 @@ Has a /hark command to say "Hark", which also has a "Say Hark" button appear tha
 (So slash command and button)
 
 Example:
-![Slack image](image.png)
+![Slack image](slack_screenshot.png)
 
 (Got my brother to test)
 
