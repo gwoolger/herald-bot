@@ -8,6 +8,8 @@ A Slack Bot to Herald the arrival of newcomers. And to also say "Hark"
 
 Has a /hark command to say "Hark", which also has a "Say Hark" button appear that gets it to say "Hark"
 
+Also it replies "Hark" when anyone messages "Hello @Herald"
+
 (So slash command and button)
 
 Example:
