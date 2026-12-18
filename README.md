@@ -17,7 +17,7 @@ Example:
 
 # How to view
 
-Join #gw
+Join [#gw](https://hackclub.enterprise.slack.com/archives/C0CU5185HGC)
 
 # info
 
